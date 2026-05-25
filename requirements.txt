@@ -1,0 +1,4 @@
+requests>=2.26.0
+pyyaml>=5.4.1
+prometheus-client>=0.13.1
+apscheduler>=3.8.1

@@ -1,0 +1,13 @@
+# Screeps配置
+screeps:
+  api_url: "https://screeps.com/api/user/memory" # 根据用户反馈调整为正确的内存数据接口URL（示例，具体需参考Screeps官方文档）
+  token: "" # 替换为从 https://screeps.com/a/#!/account 获取的API Token（参考 https://docs.screeps.com/auth-tokens.html）
+  memory_path: "stats"
+  shard: "shard3" # 根据Screeps游戏所在分片配置（常见值：shard0, shard1等）
+
+# Prometheus配置
+prometheus:
+  port: 9091
+
+# 定时任务
+interval: 65
